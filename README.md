@@ -14,7 +14,7 @@ A full-featured Learning Management System built with **Laravel 13** and **MySQL
 ## Quick Start
 
 ### Requirements
-- PHP >= 8.2
+- PHP >= 8.3
 - Composer
 - MySQL 8.0+ (or SQLite for development)
 
